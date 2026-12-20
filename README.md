@@ -264,6 +264,13 @@ people to use, growing this tool.
 ### Docker 
 Still under development
 
+### Future improvements : Planning
+* Improved addons
+* Improve logic
+* Redesign architecture for reliability
+* Docker Contained version
+* Improved tool sets and better automations
+
 ## Contributions
 
 Anyone can contribute. I want this tool to be useful for as many people as possible. If anyone wants to contribute please feel free to. One way you can contribute is by adding your tools or tools you feel like can add value to the code and the complete framework.
